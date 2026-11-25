@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Golos+Text:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
   <div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -43,6 +43,52 @@
       </div>
 
       <div id="verdict"></div>
+    </section>
+
+    <!-- ДУЭЛЬ -->
+    <section class="screen" id="s-duel">
+      <h1>Что выгоднее?</h1>
+      <p class="lead">Две видеокарты или два процессора — скажу, что быстрее и где меньше переплата за мощность.</p>
+      <div class="chips" id="duel-popular"></div>
+      <div class="duel-side">
+        <div class="field picker" id="pk-0">
+          <label>Первая модель</label>
+          <div class="search"><input type="text" placeholder="RTX 3070" autocomplete="off"><button class="clear" aria-label="Очистить">×</button></div>
+          <div class="suggest"></div>
+        </div>
+        <div class="field">
+          <label>Цена из объявления <i>— можно пусто</i></label>
+          <div class="money"><input class="d-price" type="text" inputmode="numeric" placeholder="рынок б/у"><span>₽</span></div>
+        </div>
+      </div>
+      <div class="vs">VS</div>
+      <div class="duel-side">
+        <div class="field picker" id="pk-1">
+          <label>Вторая модель</label>
+          <div class="search"><input type="text" placeholder="RTX 4060" autocomplete="off"><button class="clear" aria-label="Очистить">×</button></div>
+          <div class="suggest"></div>
+        </div>
+        <div class="field">
+          <label>Цена из объявления <i>— можно пусто</i></label>
+          <div class="money"><input class="d-price" type="text" inputmode="numeric" placeholder="рынок б/у"><span>₽</span></div>
+        </div>
+      </div>
+      <div id="duel-out"></div>
+    </section>
+
+    <!-- СИСТЕМНИК -->
+    <section class="screen" id="s-pc">
+      <h1>Оценка системника</h1>
+      <p class="lead">Вставь описание из объявления — разберу на детали и посчитаю, сколько это стоит на б/у рынке.</p>
+      <div class="field">
+        <label>Описание из объявления</label>
+        <textarea id="pc-text" rows="6" placeholder="Игровой ПК: Ryzen 5 5600, RTX 3060 12 ГБ, 16 ГБ DDR4, SSD 512 ГБ, БП 600 Вт"></textarea>
+      </div>
+      <div class="field">
+        <label>Цена в объявлении</label>
+        <div class="money"><input id="pc-price" type="text" inputmode="numeric" placeholder="55 000"><span>₽</span></div>
+      </div>
+      <div id="pc-out"></div>
     </section>
 
     <!-- СБОРКА -->
@@ -86,10 +132,12 @@
 
     <nav class="tabs">
       <button class="on" data-s="s-price"><svg viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>Оценка</button>
+      <button data-s="s-duel"><svg viewBox="0 0 24 24"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"/><path d="m13 19 6-6"/><path d="m16 16 4 4"/><path d="m19 21 2-2"/><path d="M9.5 6.5 13 3h3v3l-3.5 3.5"/><path d="m5 14 4 4"/><path d="m7 17-3 3"/><path d="m3 19 2 2"/></svg>Дуэль</button>
+      <button data-s="s-pc"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>Системник</button>
       <button data-s="s-build"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="14" r="3"/><path d="M9 6h6"/></svg>Сборка</button>
       <button data-s="s-order"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4 2.5-2.5Z"/></svg>Заказ</button>
     </nav>
   </div>
-  <script src="app.js?v=5"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>
