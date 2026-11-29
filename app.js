@@ -19,6 +19,7 @@ function paint(out, html, key) {
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 let DB = null;
+const PRO_BUILD_STARS = 99; // должно совпадать с PRO_BUILD_STARS в .env бота (по умолчанию 99)
 const state = { part: null, build: null, purpose: "games", mode: "new", lock: {}, mine: [], duel: [null, null] };
 
 /* ---------- Оценка цены ---------- */
@@ -306,12 +307,15 @@ function renderBuild() {
       ${state.mine.length ? `<button class="btn" style="margin-top:12px" id="b-reset">↩️ Вернуть оптимальную</button>` : `<p class="note">Нажми на процессор, видеокарту, память или SSD, чтобы заменить.</p>`}
       ${left >= 3000 ? `<p class="note">Остаётся ${rub(left)} — ${left >= 25000 ? "это потолок по мощности, остаток лучше пустить на монитор или SSD на 2 ТБ" : "можно взять SSD побольше или кулер потише"}.</p>` : ""}
       ${b.used ? `<p class="note">⚠️ Б/у детали проверяй перед покупкой — оценивай объявления во вкладке «Оценка».</p>` : ""}
-      <button class="btn primary" style="margin-top:14px" id="b-order">🔧 Собрать мне это под ключ</button>
+      <button class="btn primary" style="margin-top:14px" id="b-pro">⭐ Мастер доработает под тебя — ${PRO_BUILD_STARS} ⭐</button>
+      <p class="note" style="text-align:center;margin-top:6px">Проверит под твои игры, уберёт лишнее, подскажет, где сэкономить</p>
+      <button class="btn" style="margin-top:10px" id="b-order">🔧 Собрать мне это под ключ</button>
     </div>
     <p class="hint">Цены ориентировочные: новое — ${esc(DB.sources?.new || "DNS")}, б/у — ${esc(DB.sources?.used || "Авито")}</p>`, "b:" + state.purpose + state.mode);
   $$(".part.swap", out).forEach(el => el.onclick = () => openSwap(el.dataset.k));
   const rs = $("#b-reset"); if (rs) rs.onclick = () => { state.lock = {}; state.mine = []; haptic(); renderBuild(); };
   $("#b-order").onclick = () => { haptic("medium"); showScreen("s-order"); };
+  $("#b-pro").onclick = () => { haptic("medium"); sendToBot({ type: "pro_build", budget: b.budget, purpose: b.purpose, build: buildSummary(b) }); };
 }
 
 
