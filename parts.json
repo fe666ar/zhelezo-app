@@ -1,6 +1,6 @@
 {
   "_info": "Цены в рублях, ОРИЕНТИРОВОЧНЫЕ. Обновляй по рынку: руками здесь или командой /setprice в боте. score = игровая производительность (0-100), mt = производительность в работе/монтаже (0-100).",
-  "updated": "29.11.2026",
+  "updated": "30.11.2026",
   "cpu": [
     {
       "id": "r5-3600",
@@ -1046,7 +1046,7 @@
       "score": 27,
       "psu_min": 500,
       "mining_risk": true,
-      "price_new": 44799,
+      "price_new": 45999,
       "price_used": 33600
     },
     {
@@ -1237,7 +1237,7 @@
       "score": 37,
       "psu_min": 500,
       "mining_risk": false,
-      "price_new": 64499,
+      "price_new": 64999,
       "price_used": 39700
     },
     {
@@ -1345,7 +1345,7 @@
       "score": 42,
       "psu_min": 650,
       "mining_risk": false,
-      "price_new": 70999,
+      "price_new": 68999,
       "price_used": 45000,
       "estimate": true
     },
@@ -1377,7 +1377,7 @@
       "score": 44,
       "psu_min": 650,
       "mining_risk": false,
-      "price_new": 101999,
+      "price_new": 92999,
       "price_used": 52000,
       "estimate": true
     },
@@ -1658,7 +1658,7 @@
       "score": 80,
       "psu_min": 750,
       "mining_risk": false,
-      "price_new": 140999,
+      "price_new": 136999,
       "price_used": 75000
     },
     {
@@ -1758,7 +1758,7 @@
       "socket": "LGA1700",
       "ram": "DDR4",
       "tier": 1,
-      "price_new": 5299,
+      "price_new": 6399,
       "price_used": 4500
     },
     {
@@ -1776,7 +1776,7 @@
       "socket": "LGA1700",
       "ram": "DDR5",
       "tier": 2,
-      "price_new": 9999,
+      "price_new": 11199,
       "price_used": 9000
     },
     {
@@ -1812,7 +1812,7 @@
       "socket": "AM5",
       "ram": "DDR5",
       "tier": 2,
-      "price_new": 9499,
+      "price_new": 9999,
       "price_used": 10000
     },
     {
@@ -1860,7 +1860,7 @@
       "name": "DDR4 32 ГБ (2×16) 3200",
       "type": "DDR4",
       "size": 32,
-      "price_new": 26799,
+      "price_new": 28399,
       "price_used": 19400
     },
     {
@@ -1868,7 +1868,7 @@
       "name": "DDR5 16 ГБ (2×8) 6000",
       "type": "DDR5",
       "size": 16,
-      "price_new": 29999,
+      "price_new": 31499,
       "price_used": 21200
     },
     {
@@ -1929,7 +1929,7 @@
       "id": "ssd1tb",
       "name": "SSD NVMe 1 ТБ",
       "size": 1000,
-      "price_new": 13999
+      "price_new": 15299
     }
   ],
   "case": [
@@ -1954,7 +1954,7 @@
     }
   ],
   "sources": {
-    "new": "DNS, 29.11",
+    "new": "DNS, 30.11",
     "used": "оценка, уточняется по объявлениям"
   },
   "affiliate": {
